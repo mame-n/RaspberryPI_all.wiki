@@ -1,7 +1,7 @@
 GPIOをデバイスに直で読み書きして制御する方法。
 どの言語でも基本はこれをコード化したものである。
 
-pi@raspberrypi:~ $ ls -l /sys/class/gpio
+`pi@raspberrypi:~ $ ls -l /sys/class/gpio
 合計 0
 -rwxrwx--- 1 root gpio 4096  5月 26 18:50 export
 lrwxrwxrwx 1 root gpio    0  5月 26 18:50 gpiochip0 -> ../../devices/platform/soc/3f200000.gpio/gpio/gpiochip0
@@ -37,3 +37,4 @@ pi@raspberrypi:/sys/class/gpio/gpio18 $ cat active_low direction edge value
 out
 none
 0
+`
