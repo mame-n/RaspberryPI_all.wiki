@@ -1,8 +1,6 @@
 GPIOをデバイスに直で読み書きして制御する方法。
 どの言語でも基本はこれをコード化したものである。
 
-> あああ
-
 pi@raspberrypi:~ $ ls -l /sys/class/gpio
 合計 0
 -rwxrwx--- 1 root gpio 4096  5月 26 18:50 export
